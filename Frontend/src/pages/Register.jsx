@@ -20,7 +20,7 @@ function Register() {
 
     try {
       const response = await axios.post(
-        'http://localhost:3000/api/auth/register',
+        'https://chat-gpt-clone-1yzl.onrender.com/api/auth/register',
         form,
         { withCredentials: true },
       )

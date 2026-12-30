@@ -6,7 +6,7 @@ import ThemeSwitcher from '../components/ThemeSwitcher'
 
 const STORAGE_KEY = 'nexora-chat-workspace-v1'
 const SESSION_USER_KEY = 'nexora-user'
-const API_URL = 'http://localhost:3000'
+const API_URL = 'https://chat-gpt-clone-1yzl.onrender.com'
 
 function createId() {
   return globalThis.crypto?.randomUUID?.() ?? `chat-${Date.now()}-${Math.random().toString(36).slice(2)}`
